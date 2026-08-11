@@ -1,0 +1,12 @@
+{
+  "name": "bot-likes-ff",
+  "version": "1.0.0",
+  "description": "Bot de Likes Free Fire",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
